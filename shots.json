@@ -1,0 +1,6 @@
+[
+  { "name": "1-combat.jpg", "query": "?shot=combat&seed=emberfall-1" },
+  { "name": "2-map.jpg", "query": "?shot=map&seed=emberfall-1" },
+  { "name": "3-menu.jpg", "query": "?shot=menu&seed=emberfall-1" },
+  { "name": "4-reward.jpg", "query": "?shot=reward&seed=emberfall-1" }
+]
